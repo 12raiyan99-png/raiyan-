@@ -1,0 +1,6 @@
+{
+  "name": "Raiyan AI",
+  "description": "Personal bilingual Bengali and English AI assistant with Gemini chat, voice input, text-to-speech, saved history, notes, tasks, daily planner, image and PDF understanding, and web search.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
